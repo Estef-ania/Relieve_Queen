@@ -7,7 +7,10 @@
   <meta content="29 enero 2026" name="created"/>
   <meta content="Meshlab X3D Exported, https://www.meshlab.net" name="generator"/>
  </head>
- <Scene>
+ <Scene> 
+     <Viewpoint description="Vista frontal" position="0 0 10" orientation="0 1 0 0"/>
+     <Viewpoint description="Vista superior" position="0 10 0" orientation="1 0 0 -1.57"/>
+      <!-- resto de tu escena -->
   <Shape>
    <Appearance>
     <ImageTexture url="&quot;burney_relief_queen_of_the_night_draft_tex.png&quot;"/>
